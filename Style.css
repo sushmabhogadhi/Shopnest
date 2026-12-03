@@ -1,0 +1,195 @@
+
+.shop-navbar {
+    background-color: #FFF4E8;
+    border-bottom: 1px solid #E9DCCB;
+}
+
+.navbar-brand {
+    color: #713F2B;
+}
+
+.shop-navbar .nav-link {
+    color: #493B32;
+    transition: 0.3s ease;
+}
+
+.shop-navbar .nav-link:hover {
+    color: #C46A35 !important;
+}
+
+.shop-navbar .bi-cart {
+    color: #713F2B;
+}
+
+.hero-section {
+    background-image: url("herobg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #713F2B;
+}
+
+.hero-section h2 {
+    color: #713F2B;
+    font-weight: 700;
+}
+
+.hero-section p {
+    color: #493B32;
+}
+
+.product-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(113,63,43,0.15);
+}
+
+.product-img {
+    height: 250px;
+    width: 100%;
+    object-fit: fill;
+    padding: 15px;
+}
+
+.product-card .card-body {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-card .card-text {
+    height: 60px;
+    overflow: hidden;
+}
+
+.product-card .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+.text-accent {
+    color: #C46A35;
+}
+
+.offer-section {
+    background-color: #F9E8D8;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.category-card {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(113,63,43,0.15);
+}
+
+.category-card .product-img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    padding: 0;
+}
+
+.category-overlay {
+    color: #713F2B;
+    position: static;
+    background-color: #FFFFFF;
+}
+
+.category-overlay p {
+    margin-bottom: 5px;
+    color: #66564B;
+}
+
+.category-overlay span {
+    color: #C46A35;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-shopnest {
+    background-color: #C46A35;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btn-shopnest:hover {
+    background-color: #A95127;
+    color: #FFFFFF;
+}
+
+.newsletter-section {
+    background-color: #C46A35;
+    color: #FFFFFF;
+    padding: 50px 20px;
+}
+.newsletter-section .form-control {
+    padding: 12px;
+}
+
+.newsletter-section .btn {
+    background-color: #E9C8A9;
+    color: #713F2B;
+    border: none;
+    padding: 12px 20px;
+}
+
+.newsletter-section .btn:hover {
+    background-color: #C46A35;
+    color: #FFFFFF;
+}
+
+footer {
+    background-color: #49352D !important;
+    color: #FFFFFF;
+}
+
+footer h4, footer h5 {
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #F9E8D8;
+    line-height: 1.7;
+}
+
+footer a {
+      color: #F9E8D8 !important;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #E9C8A9 !important;
+    padding-left: 5px;
+}
+
+footer hr {
+    border-color: #A77B63 !important;
+}

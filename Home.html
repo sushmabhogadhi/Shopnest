@@ -1,0 +1,492 @@
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>shopnest</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+        <nav class="navbar shop-navbar p-3">
+            <a class="navbar-brand fw-bold fs-3">shopnest</a>
+            <section class="navbar-nav flex-row gap-4">
+                <a class="nav-link fw-bold fs-5" href="#">Home</a>
+                <a class="nav-link fw-bold fs-5" href="#">Shop</a>
+                <a class="nav-link fw-bold fs-5" href="#">Categories</a>
+                <a class="nav-link fw-bold fs-5" href="#">Deals</a>
+            </section>
+            <section class="navbar-nav flex-row gap-3">
+                <div class="d-flex gap-0">
+                    <input class="form-control rounded-end-0" type="text" placeholder="search product"> 
+                    <button class="btn btn-light rounded-start-0">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>       
+                <div class="position-relative" data-bs-toggle="modal" data-bs-target="#cartModal" style="cursor:pointer;">
+                    <i class="bi bi-cart fs-3"></i>
+                    <span id="cart-count" class="badge bg-danger position-absolute top-0 start-100 translate-middle">0</span>
+                </div>  
+            </section>
+        </nav>
+
+        <section class="hero-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h2>Discover Your Next Favourite Product</h2>
+                        <p>
+                            Explore the latest trends, exciting gadgets,
+                            fashion and everyday essentials at amazing prices.
+                        </p>
+                        <div class="d-flex gap-4">
+                            <a href="#" class="btn btn-shopnest btn-lg">
+                                Shop Now <i class="bi bi-arrow-right"></i>
+                            </a>
+                            <a href="#" class="btn btn-dark btn-lg">
+                                View Deals <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="offer-section d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+                <span class="badge bg-dark">LIMITED OFFER</span>
+                <span class="fw-medium">
+                    Use code <strong class="text-accent">NEST20</strong>
+                    for an extra 20% off on orders above ₹1,499!
+                </span>
+            </div>
+            <div class="small text-muted d-flex align-items-center gap-3">
+                <span><i class="bi bi-truck text-accent me-1"></i>Free Delivery</span>
+                <span><i class="bi bi-arrow-repeat text-accent me-1"></i>7-Day Easy Returns</span>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <p class="text-shopnest fw-bold mb-1">CURATED FOR YOU</p>
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center">
+                <h2 class="fw-bold">Featured Products</h2>
+                <a href="#" class="btn btn-lg">
+                    Browse All Categories
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+            <div class="container mt-4">
+                <div class="row mt-4">   
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card" data-category="fashion">
+                            <div class="product-image">
+                                <span class="discount-badge">20% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="blt.jpg" class="img-fluid product-img" alt="Premium Sneakers">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">Premium Sneakers</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <p class="card-text">
+                                    Stylish and comfortable sneakers for everyday wear.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹1,499</strong>
+                                    <span>₹1,899</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card h-100" data-category="electronics">
+                            <div class="product-image">
+                                <span class="discount-badge">20% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="bluetooth.jpg" class="img-fluid product-img" alt="Bluetooth Speaker">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">Bluetooth Speaker</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <p class="card-text">
+                                    Portable wireless speaker with powerful bass and clear sound.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹1,299</strong>
+                                    <span>₹1,599</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card h-100" data-category="electronics">
+                            <div class="product-image">
+                                <span class="discount-badge">15% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="smart watch.jpg" class="img-fluid product-img" alt="Smartwatch">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">Smartwatch</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.3)</span>
+                                </div>
+                                <p class="card-text">
+                                    Smart fitness watch with activity tracking and notifications.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹1,999</strong>
+                                    <span>₹2,399</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card h-100" data-category="electronics">
+                            <div class="product-image">
+                                <span class="discount-badge">25% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="headphones.avif" class="img-fluid product-img" alt="Wireless Headphones">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">Wireless Headphones</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.4)</span>
+                                </div>
+                                <p class="card-text">
+                                    Comfortable wireless headphones with rich sound and deep bass.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹1,499</strong>
+                                    <span>₹1,999</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card h-100" data-category="electronics">
+                            <div class="product-image">
+                                <span class="discount-badge">10% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="mouse.jpg" class="img-fluid product-img" alt="Wireless Gaming Mouse">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">Wireless Gaming Mouse</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.2)</span>
+                                </div>
+                                <p class="card-text">
+                                    Ergonomic wireless mouse with adjustable DPI and RGB lighting.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹899</strong>
+                                    <span>₹999</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 col-12 mb-4">
+                        <div class="card product-card h-100" data-category="home">
+                            <div class="product-image">
+                                <span class="discount-badge">20% OFF</span>
+                                <i class="bi bi-heart wishlist-icon"></i>
+                                <img src="book.jpg" class="img-fluid product-img" alt="The Power of Habit">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title">The Power of Habit</h5>
+                                <div class="product-rating mb-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.6)</span>
+                                </div>
+                                <p class="card-text">
+                                    An inspiring book about building positive habits and routines.
+                                </p>
+                                <div class="product-price mb-3">
+                                    <strong>₹399</strong>
+                                    <span>₹499</span>
+                                </div>
+                                <button class="btn btn-shopnest mt-auto">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <div class="d-flex flex-column justify-content-center align-items-md-center mb-4">
+                <p class="text-shopnest fw-bold mb-1">BROWSE COLLECTIONS</p>
+                <h2 class="fw-bold">Shop By Category</h2>
+                <button class="btn btn-shopnest" id="showAll">All Products</button>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-lg-3 col-md-6">
+                    <div class="card category-card h-100" data-filter="fashion">
+                        <img src="fashion.jpg" class="img-fluid product-img" alt="Fashion">
+                        <div class="card-body category-overlay text-center">
+                            <h5 class="card-title">Fashion</h5>
+                            <p>Explore the latest styles</p>
+                            <span>120+ Products</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6">
+                    <div class="card category-card h-100" data-filter="electronics">
+                        <img src="electronics.jpg" class="img-fluid product-img" alt="Electronics">
+                        <div class="card-body category-overlay text-center">
+                            <h5 class="card-title">Electronics</h5>
+                            <p>Upgrade your technology</p>
+                            <span>85+ Products</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6">
+                    <div class="card category-card h-100" data-filter="home">
+                        <img src="home & living.jpg" class="img-fluid product-img" alt="Home and Living">
+                        <div class="card-body category-overlay text-center">
+                            <h5 class="card-title">Home & Living</h5>
+                            <p>Make your home beautiful</p>
+                            <span>95+ Products</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-3 col-md-6">
+                    <div class="card category-card h-100" data-filter="beauty">
+                        <img src="beauty.jpg" class="img-fluid product-img" alt="Beauty">
+                        <div class="card-body category-overlay text-center">
+                            <h5 class="card-title">Beauty</h5>
+                            <p>Discover your beauty essentials</p>
+                            <span>60+ Products</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="newsletter-section my-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-6 col-md-6">                   
+                        <h1>Get ₹300 Off Your First Order</h1>
+                        <p>Join 25,000+ shoppers receiving early access to flash deals, new drops, and style guides.</p>
+                    </div>
+                    <div class="col-12 col-lg-6 col-md-6">
+                        <div class="input-group">
+                            <input class="form-control rounded-end-0" type="email" placeholder="Enter your Email"> 
+                            <button class="btn btn-light fw-bold rounded-start-0">
+                                Subscribe
+                            </button>
+                        </div>
+                         <small class="d-block mt-2">No spam. Unsubscribe anytime with one click.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="pt-5 pb-3">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">ShopNest</h4>
+                        <p>Your one-stop destination for everyday essentials and trending deals. Shop smarter, live better!</p>
+                    </div>
+                    <div class="col-md-2">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-decoration-none">Home</a></li>
+                            <li><a href="#" class="text-decoration-none">Products</a></li>
+                            <li><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li><a href="#" class="text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h5>Customer Support</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-decoration-none">FAQs</a></li>
+                            <li><a href="#" class="text-decoration-none">Shipping Policy</a></li>
+                            <li><a href="#" class="text-decoration-none">Return Policy</a></li>
+                            <li><a href="#" class="text-decoration-none">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h5>Follow Us</h5>
+                        <p>Stay connected for daily style drops and flash offers </p>
+                        <div class="d-flex gap-3 fs-4">
+                            <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="border-secondary">
+                <div class="text-center text-secondary">
+                    <p class="mb-0 fw-medium">&copy; 2026 ShopNest. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+            <div class="modal fade" id="cartModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">My Shopping Cart</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div id="cart-items">
+                                <p>Your cart is empty.</p>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Continue Shopping</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+        <script>
+            let cart = [];
+            let cartCount = 0;
+            let buttons = document.querySelectorAll(".product-card .btn-shopnest");
+            buttons.forEach(function(button)
+            {
+                button.addEventListener("click", function()
+                {
+                    let card = button.closest(".product-card");
+                    let name = card.querySelector(".card-title").textContent;
+                    let price = Number(card.querySelector(".product-price strong").textContent.replace(/[₹,]/g, ""));
+                    cart.push({
+                        productName: name,
+                        productPrice: price
+                    });
+                    cartCount++;
+                    document.getElementById("cart-count").textContent = cartCount;
+                    displayCart();
+                    alert(name + " added to cart!");
+                });
+            });
+
+            function removeItem(index)
+            {
+                cart.splice(index, 1);
+                cartCount--;
+                document.getElementById("cart-count").textContent = cartCount;
+                displayCart();
+            }
+            function displayCart()
+            {
+                let cartItems = document.getElementById("cart-items");
+                cartItems.innerHTML = "";
+                if(cart.length === 0)
+                {
+                    cartItems.innerHTML = "<p>Your cart is empty.</p>";
+                    return;
+                }
+                let total = 0;
+                cart.forEach(function(item, index)
+                {
+                    total += item.productPrice;
+                    cartItems.innerHTML += `
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <span>${item.productName}</span>
+                                <strong class="d-block">₹${item.productPrice}</strong>
+                            </div>
+                            <button class="btn btn-danger btn-sm" onclick="removeItem(${index})">Remove</button>
+                        </div>
+                    `;
+                });
+                cartItems.innerHTML += `
+                    <hr>
+                    <div class="d-flex justify-content-between">
+                        <strong>Total Amount</strong>
+                        <strong>₹${total}</strong>
+                    </div>
+                `;
+            }
+            
+            let categories = document.querySelectorAll(".category-card");
+
+            categories.forEach(function(category)
+            {
+                category.addEventListener("click", function()
+                {
+                    let selectedCategory = category.getAttribute("data-filter");
+
+                    let products = document.querySelectorAll(".product-card");
+
+                    products.forEach(function(product)
+                    {
+                        let productCategory = product.getAttribute("data-category");
+
+                        if(productCategory === selectedCategory)
+                        {
+                            product.parentElement.style.display = "";
+                        }
+                        else
+                        {
+                            product.parentElement.style.display = "none";
+                        }
+                    });
+                });
+            });
+
+            document.getElementById("showAll").addEventListener("click", function()
+            {
+                let products = document.querySelectorAll(".product-card");
+
+                products.forEach(function(product)
+                {
+                    product.parentElement.style.display = "";
+                });
+            });
+
+        </script>
+    </body>
+</html>
